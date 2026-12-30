@@ -1,0 +1,2 @@
+Serie: 200.00 ohm
+Paralelo: 50.00 ohm

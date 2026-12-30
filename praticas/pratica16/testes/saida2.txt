@@ -1,0 +1,2 @@
+Maior: 5 (leitura 1)
+5 5 5 5 5 5 

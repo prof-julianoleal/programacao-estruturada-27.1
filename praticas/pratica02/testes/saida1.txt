@@ -1,0 +1,2 @@
+Potencia: 444.5 W
+Energia: 1.778 kWh

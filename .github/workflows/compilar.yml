@@ -1,0 +1,23 @@
+name: Compilar programas em C
+on:
+  push:
+    paths: ['**.c', '.github/workflows/compilar.yml']
+  pull_request:
+    paths: ['**.c']
+permissions:
+  contents: read
+jobs:
+  gcc:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compilar todos os arquivos .c
+        run: |
+          falhas=0
+          while IFS= read -r -d '' f; do
+            if ! gcc -std=c11 -Wall -Wextra -o /tmp/programa "$f" -lm; then
+              echo "::error file=$f::Este programa nao compila"
+              falhas=1
+            fi
+          done < <(find . -name '*.c' -print0)
+          exit $falhas

@@ -1,0 +1,3 @@
+Quadro 1: 25 A
+Quadro 2: 35 A
+Total: 60 A

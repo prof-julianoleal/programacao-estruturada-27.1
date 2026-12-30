@@ -1,0 +1,4 @@
+Quadro 1: 3 A
+Quadro 2: 7 A
+Quadro 3: 11 A
+Total: 21 A
