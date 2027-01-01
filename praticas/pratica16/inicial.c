@@ -1,12 +1,15 @@
 // Pratica 16: complete o programa
 #include <stdio.h>
-#define N 6
 
 int main(void)
 {
-    int t[N];
+    int imax;
 
-    // leia, procure a maior e mostre
+    scanf("%d", &imax);
+
+    for (int v = 110; v <= 220; v += 110) {
+        // mostre a tensao, percorra as correntes e mude de linha
+    }
 
     return 0;
 }

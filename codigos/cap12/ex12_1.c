@@ -2,23 +2,33 @@
 
 int main(void)
 {
-    float i, soma = 0;
-    int n = 0;
+    char op;
+    float a, b;
 
-    printf("Corrente (negativo encerra): ");
-    scanf("%f", &i);
+    printf("Calcular (V, I ou R): ");
+    scanf(" %c", &op);
 
-    while (i >= 0) {
-        soma += i;      // acumulador
-        n++;            // contador
-        printf("Corrente (negativo encerra): ");
-        scanf("%f", &i);
-    }
-
-    if (n > 0) {
-        printf("%d leituras, media %.2f A\n", n, soma / n);
-    } else {
-        printf("Nenhuma leitura\n");
+    switch (op) {
+        case 'V':
+        case 'v':
+            printf("I (A) e R (ohm): ");
+            scanf("%f %f", &a, &b);
+            printf("V = %.2f V\n", a * b);
+            break;
+        case 'I':
+        case 'i':
+            printf("V (V) e R (ohm): ");
+            scanf("%f %f", &a, &b);
+            printf("I = %.3f A\n", a / b);
+            break;
+        case 'R':
+        case 'r':
+            printf("V (V) e I (A): ");
+            scanf("%f %f", &a, &b);
+            printf("R = %.2f ohm\n", a / b);
+            break;
+        default:
+            printf("Opcao invalida\n");
     }
     return 0;
 }

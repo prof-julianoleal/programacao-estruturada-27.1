@@ -1,15 +1,16 @@
-# Prática 17 — Apontadores na prática
+# Prática 17 — Menu que repete até sair
 
-**Capítulo 17 da apostila** · Usar endereços para acessar e alterar variáveis.
+**Capítulo 17 da apostila** · Usar do-while com switch para manter um programa em funcionamento.
 
 ## Roteiro
 
-1. Execute o Exemplo 17.1 e acrescente uma linha que mostre o endereço com `%p`. Execute duas vezes e compare.
-2. No depurador, observe o valor de `p` e o de `*p`.
+1. Execute o Exemplo 17.1 com 150, −5 e 75.
+2. Troque `||` por `&&` na condição. Que valores passam a ser aceitos? Desfaça.
+3. Execute o Exemplo 17.2 e acrescente a opção 4, que inverte o estado do motor.
 
 ## Programa
 
-Leia três horímetros (inteiros), o número de um motor, de 1 a 3, e as horas trabalhadas. Com um **apontador**, some as horas ao horímetro escolhido, escrevendo a soma uma única vez no código. Mostre os três valores em uma linha, separados por espaço. Se o motor não existir, não altere nada.
+Faça um totalizador de energia. Opção 1: leia um consumo inteiro, em kWh, e acrescente ao total. Opção 2: mostre `Total: 42 kWh`. Opção 0: mostre `Fim` e encerre. Para outra opção, mostre `Opcao invalida`. O programa repete até a opção 0.
 
 Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** e cole no [OnlineGDB](https://www.onlinegdb.com/), com a linguagem **C** selecionada.
 
@@ -17,38 +18,41 @@ Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** 
 
 ## Testes
 
-Entrada: `100 200 300 2 8`
+Entrada: `1 30 1 12 2 0`
 
 Saída esperada:
 
 ```text
-100 208 300
+Total: 42 kWh
+Fim
 ```
 
-Entrada: `0 0 0 1 5`
+Entrada: `2 7 0`
 
 Saída esperada:
 
 ```text
-5 0 0
+Total: 0 kWh
+Opcao invalida
+Fim
 ```
 
-Entrada: `10 20 30 4 9`
+Entrada: `0`
 
 Saída esperada:
 
 ```text
-10 20 30
+Fim
 ```
 
 ## Desafio
 
-Troque os valores de duas variáveis usando dois apontadores.
+Acrescente a opção 3, que zera o total, mas só se o usuário confirmar digitando 1.
 
 ## Para responder
 
-1. O que poderia acontecer sem o teste de `NULL`?
-2. Onde mais, neste programa, você usou endereços?
+1. Por que o total deve ser declarado fora do laço?
+2. O `break` do `switch` encerra o `do-while`? Como você verificou?
 
 ---
 [Voltar ao início](../../README.md)

@@ -1,17 +1,15 @@
-# Prática 8 — Depurador do OnlineGDB
+# Prática 8 — Saídas digitais bit a bit
 
-**Capítulo 8 da apostila** · Encontrar erros de lógica com breakpoints e execução passo a passo.
+**Capítulo 8 da apostila** · Ligar, desligar e testar bits com máscaras.
 
 ## Roteiro
 
-1. Cole o código inicial desta prática, que tem **dois** erros de lógica. Ele compila.
-2. Clique no número da primeira linha de cálculo para criar um breakpoint e depois em **Debug** e **start**.
-3. Avance com **step over** e observe as variáveis locais no painel lateral.
-4. Anote em que linha cada valor deixou de ser o esperado.
+1. Execute o Exemplo 8.1 e confira cada passo em binário, no papel.
+2. Troque `reles |= (1 << 0)` por `reles = (1 << 0)` no meio do programa. O que aconteceu com os outros relés?
 
 ## Programa
 
-O programa lê três temperaturas inteiras, em °C, e deveria mostrar a média com uma casa decimal e, na linha seguinte, a média convertida para °F (`F = 1.8 * C + 32`). Encontre e corrija os dois erros.
+Leia o estado de oito saídas em hexadecimal e o número de um bit, de 0 a 7. Mostre três linhas: o byte depois de **ligar** esse bit, o byte depois de **desligar** esse bit e o valor atual do bit, sempre a partir do valor original. Use o formato `Liga: 0x25`, `Desliga: 0x21`, `Bit: 1`.
 
 Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** e cole no [OnlineGDB](https://www.onlinegdb.com/), com a linguagem **C** selecionada.
 
@@ -19,41 +17,44 @@ Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** 
 
 ## Testes
 
-Entrada: `20 21 23`
+Entrada: `25 2`
 
 Saída esperada:
 
 ```text
-21.3 C
-70.4 F
+Liga: 0x25
+Desliga: 0x21
+Bit: 1
 ```
 
-Entrada: `0 0 0`
+Entrada: `00 7`
 
 Saída esperada:
 
 ```text
-0.0 C
-32.0 F
+Liga: 0x80
+Desliga: 0x00
+Bit: 0
 ```
 
-Entrada: `-5 10 4`
+Entrada: `FF 0`
 
 Saída esperada:
 
 ```text
-3.0 C
-37.4 F
+Liga: 0xFF
+Desliga: 0xFE
+Bit: 1
 ```
 
 ## Desafio
 
-Escreva um programa com um erro de lógica proposital e troque com um colega.
+Mostre os oito bits do valor original, do bit 7 ao bit 0, e também o byte com o bit escolhido invertido.
 
 ## Para responder
 
-1. Quais eram os dois erros?
-2. Por que o compilador não os encontrou?
+1. Por que é preciso o `~` para desligar?
+2. Em que caso ligar o bit não muda o byte?
 
 ---
 [Voltar ao início](../../README.md)

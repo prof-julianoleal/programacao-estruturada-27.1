@@ -2,15 +2,16 @@
 
 int main(void)
 {
-    unsigned char reles = 0;                    // todos desligados
+    float v;
+    int dentro, fora;
 
-    reles |= (1 << 0) | (1 << 2) | (1 << 5);    // liga 0, 2 e 5
-    printf("Liga 0, 2 e 5: 0x%02X\n", reles);
+    printf("Tensao (V): ");
+    scanf("%f", &v);
 
-    reles &= ~(1 << 2);                         // desliga o 2
-    printf("Desliga o 2:   0x%02X\n", reles);
+    dentro = v >= 198 && v <= 242;
+    fora = !dentro;             // o mesmo que v < 198 || v > 242
 
-    reles ^= (1 << 7);                          // inverte o 7
-    printf("Inverte o 7:   0x%02X\n", reles);
+    printf("Dentro da faixa: %d\n", dentro);
+    printf("Fora da faixa:   %d\n", fora);
     return 0;
 }

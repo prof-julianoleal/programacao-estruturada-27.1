@@ -3,11 +3,14 @@
 
 int main(void)
 {
-    int quadros, circuitos;
+    float p, r;
 
-    scanf("%d %d", &quadros, &circuitos);
+    scanf("%f", &p);
+    r = 220.0 * 220.0 / p;
 
-    // dois lacos aninhados
+    for (int v = 180; v <= 220; v += 10) {
+        // calcule e mostre
+    }
 
     return 0;
 }

@@ -2,13 +2,16 @@
 
 int main(void)
 {
-    int geral, emergencia, local, remoto, permissao;
+    int estoque = 100, sobra;
 
-    printf("Geral, emergencia, local, remoto (0/1): ");
-    scanf("%d %d %d %d", &geral, &emergencia, &local, &remoto);
-
-    permissao = geral && !emergencia && (local || remoto);
-
-    printf("Permissao de partida: %d\n", permissao);
+    estoque -= 30;
+    printf("Saida de 30:    %d\n", estoque);
+    estoque += 12;
+    printf("Entrada de 12:  %d\n", estoque);
+    estoque--;
+    printf("Um descartado:  %d\n", estoque);
+    sobra = estoque % 2;
+    estoque /= 2;
+    printf("Para cada um:   %d, sobra %d\n", estoque, sobra);
     return 0;
 }

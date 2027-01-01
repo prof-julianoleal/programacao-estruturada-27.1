@@ -1,2 +1,3 @@
-0.0 C
-32.0 F
+Liga: 0x80
+Desliga: 0x00
+Bit: 0

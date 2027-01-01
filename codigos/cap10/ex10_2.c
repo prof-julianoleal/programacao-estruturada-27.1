@@ -2,22 +2,22 @@
 
 int main(void)
 {
-    float kwh, valor;
+    int agua;
+    float v;
 
-    printf("Consumo (kWh): ");
-    scanf("%f", &kwh);
+    printf("Ha agua? (1/0): ");
+    scanf("%d", &agua);
+    printf("Tensao (V): ");
+    scanf("%f", &v);
 
-    if (kwh < 0) {
-        printf("Consumo invalido\n");
-    } else {
-        if (kwh <= 100) {
-            valor = kwh * 0.60;
-        } else if (kwh <= 200) {
-            valor = 60 + (kwh - 100) * 0.80;
+    if (agua) {
+        if (v >= 198 && v <= 242) {
+            printf("Bomba LIGADA\n");
         } else {
-            valor = 140 + (kwh - 200) * 1.00;
+            printf("Bloqueada: tensao fora da faixa\n");
         }
-        printf("Valor: R$ %.2f\n", valor);
+    } else {
+        printf("Bloqueada: falta de agua\n");
     }
     return 0;
 }

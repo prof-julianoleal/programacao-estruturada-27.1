@@ -3,14 +3,11 @@
 
 int main(void)
 {
-    int codigo;
-    float x;
+    float nivel;
 
-    scanf("%d %f", &codigo, &x);
+    scanf("%f", &nivel);
 
-    switch (codigo) {
-        // complete
-    }
+    // classifique com else if
 
     return 0;
 }

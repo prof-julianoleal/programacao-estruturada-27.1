@@ -1,6 +1,6 @@
 # Projetos dos grupos
 
-Requisitos, temas, cronograma e critérios estão no Capítulo 19 da [apostila](../apostila/Apostila_Programacao_Estruturada.pdf).
+Atividade opcional: só será feita se o professor combinar com a turma. Requisitos, temas, etapas e critérios estão no Capítulo 21 da [apostila](../apostila/Apostila_Programacao_Estruturada.pdf).
 
 Cada grupo cria a sua pasta, com o nome do projeto, por exemplo `controle-de-reservatorio`:
 

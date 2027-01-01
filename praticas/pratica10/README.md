@@ -1,15 +1,16 @@
-# Prática 10 — Classificação por faixas
+# Prática 10 — Alarme de sobretensão
 
-**Capítulo 10 da apostila** · Encadear decisões e testar todas as fronteiras.
+**Capítulo 10 da apostila** · Escrever decisões simples, compostas e aninhadas.
 
 ## Roteiro
 
-1. Execute o Exemplo 10.1 com as seis tensões sugeridas no comentário.
-2. Inverta a ordem das duas primeiras condições e repita os testes. O que deu errado?
+1. Execute o Exemplo 10.1 com resistência 100 e depois 0.
+2. Coloque um ponto e vírgula logo depois do `if (...)` e veja a mensagem do compilador. Desfaça.
+3. No Exemplo 10.2, percorra os três caminhos.
 
 ## Programa
 
-Leia a temperatura de um motor, em °C, e mostre: abaixo de 60, `Normal`; de 60 a menos de 90, `Atencao`; de 90 a menos de 120, `Alarme`; 120 ou mais, `Desligar`.
+Leia a tensão medida e a nominal, em volts. Se a nominal for menor ou igual a zero, mostre `Dado invalido`. Senão, mostre `Alarme: sobretensao` se a medida passar de 1,10 vez a nominal, ou `Normal`, caso contrário.
 
 Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** e cole no [OnlineGDB](https://www.onlinegdb.com/), com a linguagem **C** selecionada.
 
@@ -17,7 +18,7 @@ Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** 
 
 ## Testes
 
-Entrada: `59.9`
+Entrada: `225 220`
 
 Saída esperada:
 
@@ -25,38 +26,38 @@ Saída esperada:
 Normal
 ```
 
-Entrada: `60`
+Entrada: `250 220`
 
 Saída esperada:
 
 ```text
-Atencao
+Alarme: sobretensao
 ```
 
-Entrada: `90`
+Entrada: `242 220`
 
 Saída esperada:
 
 ```text
-Alarme
+Normal
 ```
 
-Entrada: `120`
+Entrada: `220 0`
 
 Saída esperada:
 
 ```text
-Desligar
+Dado invalido
 ```
 
 ## Desafio
 
-Leia também a classe de isolação (B, F ou H) e use os limites máximos de 130, 155 e 180 °C para decidir o desligamento.
+No caso de alarme, mostre também de quantos por cento foi a sobretensão.
 
 ## Para responder
 
-1. Quais são os valores mínimos de teste para cobrir todas as fronteiras?
-2. Por que não é preciso escrever `t >= 60 && t < 90`?
+1. Que valores você usou para testar a fronteira?
+2. O que o seu programa faz com uma tensão medida negativa? O que deveria fazer?
 
 ---
 [Voltar ao início](../../README.md)

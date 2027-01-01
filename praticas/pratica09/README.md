@@ -1,16 +1,17 @@
-# Prática 9 — Decisões com if e else
+# Prática 9 — Depurador do OnlineGDB
 
-**Capítulo 9 da apostila** · Escrever decisões simples, compostas e aninhadas.
+**Capítulo 9 da apostila** · Encontrar erros de lógica com breakpoints e execução passo a passo.
 
 ## Roteiro
 
-1. Execute o Exemplo 9.1 com resistência 100 e depois 0.
-2. Coloque um ponto e vírgula logo depois do `if (...)` e veja a mensagem do compilador. Desfaça.
-3. No Exemplo 9.2, percorra os três caminhos.
+1. Cole o código inicial desta prática, que tem **dois** erros de lógica. Ele compila.
+2. Clique no número da primeira linha de cálculo para criar um breakpoint e depois em **Debug** e **start**.
+3. Avance com **step over** e observe as variáveis locais no painel lateral.
+4. Anote em que linha cada valor deixou de ser o esperado.
 
 ## Programa
 
-Leia a corrente medida e a nominal de um motor, em ampères. Se a nominal for menor ou igual a zero, mostre `Dado invalido`. Senão, mostre `Desarmar` se a medida passar de 1,15 vez a nominal, ou `Normal`, caso contrário.
+O programa lê três temperaturas inteiras, em °C, e deveria mostrar a média com uma casa decimal e, na linha seguinte, a média convertida para °F (`F = 1.8 * C + 32`). Encontre e corrija os dois erros.
 
 Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** e cole no [OnlineGDB](https://www.onlinegdb.com/), com a linguagem **C** selecionada.
 
@@ -18,46 +19,41 @@ Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** 
 
 ## Testes
 
-Entrada: `8 10`
+Entrada: `20 21 23`
 
 Saída esperada:
 
 ```text
-Normal
+21.3 C
+70.4 F
 ```
 
-Entrada: `12 10`
+Entrada: `0 0 0`
 
 Saída esperada:
 
 ```text
-Desarmar
+0.0 C
+32.0 F
 ```
 
-Entrada: `11 10`
+Entrada: `-5 10 4`
 
 Saída esperada:
 
 ```text
-Normal
-```
-
-Entrada: `5 0`
-
-Saída esperada:
-
-```text
-Dado invalido
+3.0 C
+37.4 F
 ```
 
 ## Desafio
 
-No caso de desarme, mostre também de quantos por cento foi a sobrecarga.
+Escreva um programa com um erro de lógica proposital e troque com um colega.
 
 ## Para responder
 
-1. Que valores você usou para testar a fronteira?
-2. O que o seu programa faz com corrente medida negativa? O que deveria fazer?
+1. Quais eram os dois erros?
+2. Por que o compilador não os encontrou?
 
 ---
 [Voltar ao início](../../README.md)

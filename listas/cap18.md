@@ -1,24 +1,28 @@
-# Capítulo 18 — Relação entre Apontadores e Arrays
+# Capítulo 18 — Arrays
 
 Exercícios propostos. O gabarito está no Apêndice E da [apostila](../apostila/Apostila_Programacao_Estruturada.pdf). Tente resolver antes de consultar!
 
 ## Exercícios de fixação
 
-**18.1** Com `int v[5] = {2, 4, 6, 8, 10}, *p = v + 1;`, quanto vale: (a) `*p`; (b) `*(p + 2)`; (c) `*p + 2`; (d) `p[1]`; (e) `p - v`?
+**18.1** Dado `int v[6] = {4, 8, 15, 16, 23, 42};`, quanto vale: (a) `v[0]`; (b) `v[5]`; (c) `v[v[0] - 1]`; (d) `v[2] + v[3]`? O que há de errado com `v[6]`?
 
-**18.2** Reescreva sem colchetes: `for (int i = 0; i < 5; i++) soma += v[i];`
+**18.2** Leia oito números inteiros e mostre-os na ordem inversa.
 
-**18.3** Um `int` ocupa 4 bytes. Se `v` começa no endereço 1000, em que endereço está `v[3]`? E se fosse um array de `double`?
+**18.3** Leia dez temperaturas e mostre a maior e a *posição* em que ela ocorreu.
 
-**18.4** Escreva um programa que inverta um array de seis elementos usando dois apontadores: um avança a partir do início e o outro recua a partir do fim.
+**18.4** Leia seis valores e um número procurado. Diga em que posição ele está ou que não foi encontrado.
+
+**18.5** Encontre o erro: `int v[10]; for (int i = 1; i <= 10; i++) v[i] = 0;`
 
 ## Exercício contextualizado
 
-**18.5** Um equipamento guarda dez leituras em um array. Usando só apontadores, conte quantas passaram do limite informado pelo usuário e mostre o endereço relativo (posição) de cada uma.
+**18.6** Guarde o consumo dos 7 dias da semana, em kWh. Mostre o total, a média, o dia de maior consumo e quantos dias passaram de 10 kWh.
 
-## Questão de interpretação conceitual
+## Questões de interpretação conceitual
 
-**18.6** Explique, com as suas palavras, por que os índices em C começam em zero.
+**18.7** Por que a média de $n$ valores pode ser calculada sem array, mas a lista dos valores acima da média, não?
+
+**18.8** Quantas posições deve ter um array de `char` para guardar “Garanhuns”?
 
 ---
 [Voltar ao início](../README.md) · [Prática 18](../praticas/pratica18/README.md)

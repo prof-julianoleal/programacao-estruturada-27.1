@@ -1,4 +1,4 @@
-# Prática 3 — Entrada de dados
+# Prática 3 — Tensão, corrente e potência
 
 **Capítulo 3 da apostila** · Ler valores do teclado e aplicar o modelo entrada, processamento e saída.
 
@@ -10,7 +10,7 @@
 
 ## Programa
 
-Leia dois resistores, em ohms. Mostre a resistência equivalente em série e em paralelo, com duas casas decimais.
+Leia a tensão, em volts, e a corrente, em ampères. Mostre a potência com uma casa decimal, no formato `Potencia: 1100.0 W`.
 
 Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** e cole no [OnlineGDB](https://www.onlinegdb.com/), com a linguagem **C** selecionada.
 
@@ -18,41 +18,38 @@ Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** 
 
 ## Testes
 
-Entrada: `100 100`
+Entrada: `220 5`
 
 Saída esperada:
 
 ```text
-Serie: 200.00 ohm
-Paralelo: 50.00 ohm
+Potencia: 1100.0 W
 ```
 
-Entrada: `220 470`
+Entrada: `127 0.5`
 
 Saída esperada:
 
 ```text
-Serie: 690.00 ohm
-Paralelo: 149.86 ohm
+Potencia: 63.5 W
 ```
 
-Entrada: `1000 10`
+Entrada: `12 2`
 
 Saída esperada:
 
 ```text
-Serie: 1010.00 ohm
-Paralelo: 9.90 ohm
+Potencia: 24.0 W
 ```
 
 ## Desafio
 
-Leia também a tensão da fonte e mostre a corrente total em cada ligação.
+Leia também o tempo de uso, em horas, e mostre a energia, em kWh.
 
 ## Para responder
 
-1. O valor em paralelo é sempre menor que o menor dos dois resistores? Teste.
-2. O que acontece se os dois valores forem zero?
+1. O que acontece se você digitar os dois valores na mesma linha? E em linhas separadas?
+2. Por que o `scanf` leva `&` e o `printf` não?
 
 ---
 [Voltar ao início](../../README.md)

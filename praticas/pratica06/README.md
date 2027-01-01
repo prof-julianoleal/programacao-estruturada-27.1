@@ -1,16 +1,16 @@
-# Prática 6 — Expressões lógicas
+# Prática 6 — Rastreamento passo a passo
 
-**Capítulo 6 da apostila** · Traduzir condições de segurança em expressões lógicas.
+**Capítulo 6 da apostila** · Prever e conferir os valores de uma variável depois de cada atribuição.
 
 ## Roteiro
 
-1. Execute o Exemplo 6.2 com as entradas `1 0 0 1`, `1 1 0 1` e `0 0 1 1`.
-2. Retire os parênteses de `(local || remoto)` e repita os testes. Em qual deles o resultado ficou perigoso?
-3. Recoloque os parênteses.
+1. No papel, faça o teste de mesa do Exemplo 6.1. Só depois execute e compare.
+2. No Exemplo 6.2, troque de lugar as linhas que calculam `sobra` e dividem `estoque`. Explique a diferença.
+3. Troque `estoque--` por `--estoque`. A saída muda? Por quê?
 
 ## Programa
 
-Uma prensa só aciona se os **dois** botões estiverem pressionados, a grade estiver fechada e não houver emergência. Leia, nesta ordem: botão 1, botão 2, grade e emergência (0 ou 1). Mostre `Acionar: 1` ou `Acionar: 0`.
+Leia um número inteiro `x` de 0 a 1000. Usando só operadores **abreviados**, faça nesta ordem: some 5; dobre; subtraia 3; fique com o resto da divisão por 10. Mostre `x` depois de cada passo, um valor por linha.
 
 Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** e cole no [OnlineGDB](https://www.onlinegdb.com/), com a linguagem **C** selecionada.
 
@@ -18,46 +18,47 @@ Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** 
 
 ## Testes
 
-Entrada: `1 1 1 0`
+Entrada: `4`
 
 Saída esperada:
 
 ```text
-Acionar: 1
+9
+18
+15
+5
 ```
 
-Entrada: `1 0 1 0`
+Entrada: `0`
 
 Saída esperada:
 
 ```text
-Acionar: 0
+5
+10
+7
+7
 ```
 
-Entrada: `1 1 1 1`
+Entrada: `10`
 
 Saída esperada:
 
 ```text
-Acionar: 0
-```
-
-Entrada: `1 1 0 0`
-
-Saída esperada:
-
-```text
-Acionar: 0
+15
+30
+27
+7
 ```
 
 ## Desafio
 
-Acrescente a chave de manutenção: com ela ligada, a prensa aciona com a grade aberta, mas ainda exige os dois botões e nenhuma emergência.
+Descubra, sem executar, para quais valores de `x` o último resultado é 7. Depois confira com o programa.
 
 ## Para responder
 
-1. Quantas combinações de entrada existem? Quantas acionam a prensa?
-2. Por que se exigem dois botões?
+1. Preencha antes de executar: com `x = 4`, quais são os quatro valores?
+2. Qual é a diferença entre `x =- 3` e `x -= 3`?
 
 ---
 [Voltar ao início](../../README.md)

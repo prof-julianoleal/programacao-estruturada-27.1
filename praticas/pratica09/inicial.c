@@ -3,11 +3,16 @@
 
 int main(void)
 {
-    float i, in;
+    int a, b, c;
+    float media, f;
 
-    scanf("%f %f", &i, &in);
+    scanf("%d %d %d", &a, &b, &c);
 
-    // decida e mostre
+    media = a + b + c / 3;
+    f = 9 / 5 * media + 32;
+
+    printf("%.1f C\n", media);
+    printf("%.1f F\n", f);
 
     return 0;
 }

@@ -2,10 +2,14 @@
 
 int main(void)
 {
-    int a = 7, b = 8;
-    int soma = a + b;
-    float media = soma / 2.0;   // 2.0 torna a divisao decimal
+    unsigned int estado;
 
-    printf("Media: %.1f\n", media);
+    printf("Estado (hexadecimal): ");
+    scanf("%x", &estado);
+
+    printf("Energizado: %u\n", estado & 1);
+    printf("Girando:    %u\n", (estado >> 1) & 1);
+    printf("Falha:      %u\n", (estado >> 3) & 1);
+    printf("Codigo:     %u\n", (estado >> 4) & 7);
     return 0;
 }

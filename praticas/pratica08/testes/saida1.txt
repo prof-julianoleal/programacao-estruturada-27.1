@@ -1,2 +1,3 @@
-21.3 C
-70.4 F
+Liga: 0x25
+Desliga: 0x21
+Bit: 1

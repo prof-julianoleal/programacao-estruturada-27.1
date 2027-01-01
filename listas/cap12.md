@@ -1,36 +1,34 @@
-# Capítulo 12 — Repetição com Teste no Início: while
+# Capítulo 12 — Seleção por Valor: switch
 
 Exercícios propostos. O gabarito está no Apêndice E da [apostila](../apostila/Apostila_Programacao_Estruturada.pdf). Tente resolver antes de consultar!
 
 ## Exercícios de fixação
 
-**12.1** Faça o teste de mesa e diga o que será mostrado:
+**12.1** O que será mostrado para `n = 1`? E para `n = 2` e `n = 7`?
 
 ```c
-int n = 20;
-while (n > 1) {
-    printf("%d ", n);
-    n /= 2;
+switch (n) {
+    case 1: printf("A");
+    case 2: printf("B"); break;
+    default: printf("C");
 }
 ```
 
-**12.2** Escreva um programa que faça a contagem regressiva de 10 a 0 e mostre “Partida!”.
+**12.2** Leia um número de 1 a 7 e mostre o dia da semana. Trate valores inválidos.
 
-**12.3** Quantas vezes cada laço repete? (a) `i = 0; while (i < 5) i++;` (b) `i = 5; while (i < 5) i++;` (c) `i = 0; while (i < 5);`
+**12.3** Leia dois números e um operador (`+`, `-`, `*` ou `/`) e mostre o resultado.
 
-**12.4** Leia números inteiros até o usuário digitar 0. Mostre quantos eram pares e quantos eram ímpares.
-
-**12.5** Leia um inteiro positivo e mostre quantos algarismos ele tem. Dica: divida por 10 sucessivamente.
+**12.4** Melhore o Exemplo 12.1: impeça a divisão por zero nas opções `I` e `R`.
 
 ## Exercício contextualizado
 
-**12.6** Uma bateria de 60 Ah alimenta uma carga e perde 3,5 Ah por hora. O sistema desliga ao chegar a 20 % da carga ou menos. Mostre a carga restante hora a hora e em quantas horas ocorre o desligamento.
+**12.5** Um conversor de frequência mostra códigos de falha (hipotéticos): 1, subtensão; 2, sobretensão; 3, sobrecorrente; 4 e 5, sobretemperatura; outro valor, falha desconhecida. Leia o código e mostre a descrição e uma ação recomendada.
 
 ## Questões de interpretação conceitual
 
-**12.7** Por que o acumulador deve ser zerado antes do laço, e não dentro dele?
+**12.6** Reescreva com `switch`, se for possível, ou explique por que não é: “se a temperatura passar de 60 °C, ligue o ventilador”.
 
-**12.8** Quando um laço infinito é um erro e quando é a solução correta?
+**12.7** Qual é o papel do `default` em um programa que controla uma máquina?
 
 ---
 [Voltar ao início](../README.md) · [Prática 12](../praticas/pratica12/README.md)

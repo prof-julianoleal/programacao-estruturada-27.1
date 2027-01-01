@@ -1,18 +1,17 @@
 #include <stdio.h>
-#include <math.h>
+#define I_MIN 4.0
+#define I_MAX 20.0
+#define T_MAX 150.0
 
 int main(void)
 {
-    double r, x, z;
+    float i, t;
 
-    printf("R (ohm): ");
-    scanf("%lf", &r);
-    printf("X (ohm): ");
-    scanf("%lf", &x);
+    printf("Corrente (mA): ");
+    scanf("%f", &i);
 
-    z = sqrt(r * r + x * x);
+    t = (i - I_MIN) * T_MAX / (I_MAX - I_MIN);
 
-    printf("Z = %.2f ohm\n", z);
-    printf("Fator de potencia = %.2f\n", r / z);
+    printf("Temperatura: %.1f C\n", t);
     return 0;
 }

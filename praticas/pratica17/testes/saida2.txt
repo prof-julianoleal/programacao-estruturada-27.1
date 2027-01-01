@@ -1,1 +1,3 @@
-5 0 0
+Total: 0 kWh
+Opcao invalida
+Fim

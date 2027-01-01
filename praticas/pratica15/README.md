@@ -1,15 +1,15 @@
-# Prática 15 — Laços aninhados
+# Prática 15 — Tabela de potência
 
-**Capítulo 15 da apostila** · Percorrer linhas e colunas e controlar o fluxo com break e continue.
+**Capítulo 15 da apostila** · Gerar tabelas com repetição contada.
 
 ## Roteiro
 
-1. Execute o Exemplo 15.1 e troque a expressão pela porta OU exclusivo: `a != b`.
-2. Execute o Exemplo 15.2 e acompanhe no depurador o efeito do `continue` e do `break`.
+1. Execute o Exemplo 15.1 e altere o passo para 1 V.
+2. Reescreva o laço desse exemplo com `while` e compare as saídas.
 
 ## Programa
 
-Leia a quantidade de quadros e de circuitos por quadro. Depois leia as correntes, inteiras, quadro por quadro. Mostre o total de cada quadro no formato `Quadro 1: 25 A` e, no fim, `Total: 60 A`.
+Leia a potência nominal de uma carga resistiva em 220 V, em W. Mostre uma tabela com a potência em 180, 190, 200, 210 e 220 V, considerando a resistência constante, no formato `180 V: 736.4 W`. Lembre-se: R = 220² / P e, em cada tensão, a potência é V² / R.
 
 Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** e cole no [OnlineGDB](https://www.onlinegdb.com/), com a linguagem **C** selecionada.
 
@@ -17,44 +17,38 @@ Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** 
 
 ## Testes
 
-Entrada: `2 3 10 5 10 20 10 5`
+Entrada: `1100`
 
 Saída esperada:
 
 ```text
-Quadro 1: 25 A
-Quadro 2: 35 A
-Total: 60 A
+180 V: 736.4 W
+190 V: 820.5 W
+200 V: 909.1 W
+210 V: 1002.3 W
+220 V: 1100.0 W
 ```
 
-Entrada: `1 1 7`
+Entrada: `5500`
 
 Saída esperada:
 
 ```text
-Quadro 1: 7 A
-Total: 7 A
-```
-
-Entrada: `3 2 1 2 3 4 5 6`
-
-Saída esperada:
-
-```text
-Quadro 1: 3 A
-Quadro 2: 7 A
-Quadro 3: 11 A
-Total: 21 A
+180 V: 3681.8 W
+190 V: 4102.3 W
+200 V: 4545.5 W
+210 V: 5011.4 W
+220 V: 5500.0 W
 ```
 
 ## Desafio
 
-Mostre também o número do quadro mais carregado.
+Acrescente a corrente em cada tensão e destaque a linha em que a potência cai abaixo de 80 % da nominal.
 
 ## Para responder
 
-1. Onde você zerou o total do quadro? E o total geral?
-2. Quantos `scanf` de corrente são executados com 3 quadros e 4 circuitos?
+1. Quantas voltas o laço deu? Quais são o primeiro e o último valor do contador?
+2. Por que a resistência deve ser calculada fora do laço?
 
 ---
 [Voltar ao início](../../README.md)

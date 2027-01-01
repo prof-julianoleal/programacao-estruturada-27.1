@@ -1,15 +1,15 @@
-# Prática 16 — Registro de leituras em array
+# Prática 16 — Tabela de duas entradas
 
-**Capítulo 16 da apostila** · Guardar, percorrer e analisar um conjunto de valores.
+**Capítulo 16 da apostila** · Percorrer linhas e colunas com laços aninhados.
 
 ## Roteiro
 
-1. Execute o Exemplo 16.1 no depurador e observe o array sendo preenchido.
-2. Troque a condição por `k <= N` e veja o que acontece. O compilador avisou? Desfaça.
+1. Execute o Exemplo 16.1 e troque a expressão pela porta OU exclusivo: `a != b`.
+2. Execute o Exemplo 16.2 e acompanhe no depurador o efeito do `continue` e do `break`.
 
 ## Programa
 
-Leia seis temperaturas inteiras. Mostre a maior e a posição em que ocorreu (de 1 a 6), no formato `Maior: 31 (leitura 4)`. Na linha seguinte, mostre as leituras na ordem inversa, separadas por espaço. Se houver empate, vale a primeira.
+Leia a maior corrente da tabela, um inteiro de 1 a 10. Para as tensões de 110 e 220 V, uma por linha, mostre as potências para correntes de 1 A até esse valor, separadas por espaço, no formato `110 V: 110 220 330`.
 
 Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** e cole no [OnlineGDB](https://www.onlinegdb.com/), com a linguagem **C** selecionada.
 
@@ -17,41 +17,41 @@ Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** 
 
 ## Testes
 
-Entrada: `25 28 30 31 29 27`
+Entrada: `3`
 
 Saída esperada:
 
 ```text
-Maior: 31 (leitura 4)
-27 29 31 30 28 25
+110 V: 110 220 330
+220 V: 220 440 660
 ```
 
-Entrada: `5 5 5 5 5 5`
+Entrada: `1`
 
 Saída esperada:
 
 ```text
-Maior: 5 (leitura 1)
-5 5 5 5 5 5
+110 V: 110
+220 V: 220
 ```
 
-Entrada: `-3 -1 -7 -2 -9 -4`
+Entrada: `4`
 
 Saída esperada:
 
 ```text
-Maior: -1 (leitura 2)
--4 -9 -2 -7 -1 -3
+110 V: 110 220 330 440
+220 V: 220 440 660 880
 ```
 
 ## Desafio
 
-Ordene o array do menor para o maior, trocando de lugar os vizinhos fora de ordem.
+Acrescente a linha de 127 V, sem repetir o laço interno, e uma linha de cabeçalho com as correntes.
 
 ## Para responder
 
-1. Por que não dá para mostrar na ordem inversa sem um array?
-2. Qual é o maior índice válido?
+1. Em qual dos laços fica a quebra de linha? Por quê?
+2. Quantas multiplicações são feitas com corrente máxima 8?
 
 ---
 [Voltar ao início](../../README.md)

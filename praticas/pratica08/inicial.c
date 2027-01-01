@@ -3,16 +3,12 @@
 
 int main(void)
 {
-    int a, b, c;
-    float media, f;
+    unsigned int x;
+    int n;
 
-    scanf("%d %d %d", &a, &b, &c);
+    scanf("%x %d", &x, &n);
 
-    media = a + b + c / 3;
-    f = 9 / 5 * media + 32;
-
-    printf("%.1f C\n", media);
-    printf("%.1f F\n", f);
+    // aplique as mascaras e mostre com %02X
 
     return 0;
 }

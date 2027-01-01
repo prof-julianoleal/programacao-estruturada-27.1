@@ -1,34 +1,35 @@
-# Capítulo 10 — Decisão Múltipla: else if
+# Capítulo 10 — Decisão Simples e Composta: if e else
 
 Exercícios propostos. O gabarito está no Apêndice E da [apostila](../apostila/Apostila_Programacao_Estruturada.pdf). Tente resolver antes de consultar!
 
 ## Exercícios de fixação
 
-**10.1** O que mostra o Exemplo 10.1 para: (a) 11,0; (b) 12,99; (c) 25?
-
-**10.2** Leia um número e diga se é positivo, negativo ou zero.
-
-**10.3** Leia três valores e mostre o maior deles.
-
-**10.4** Leia os três lados de um triângulo e classifique em equilátero, isósceles ou escaleno.
-
-**10.5** Corrija a lógica:
+**10.1** O que será mostrado para `t = 80`? E para `t = 60`?
 
 ```c
-if (t > 40)      printf("Atencao");
-else if (t > 60) printf("Alarme");
-else if (t > 80) printf("Desligar");
+if (t > 70)
+    printf("Alarme ");
+    printf("Ventilador ligado ");
+printf("Fim");
 ```
+
+**10.2** Leia um número inteiro e diga se é par ou ímpar.
+
+**10.3** Leia dois valores e mostre o maior. O que o seu programa faz se forem iguais?
+
+**10.4** Leia a nota final e mostre “Aprovado” se for maior ou igual a 6,0, ou “Exame final”, caso contrário.
+
+**10.5** Desenhe o fluxograma do exercício 10.3.
 
 ## Exercícios contextualizados
 
-**10.6** Classifique a relação entre a corrente medida e a nominal, $I/I_n$: até 1,0, “Normal”; até 1,25, “Sobrecarga leve”; até 6,0, “Sobrecarga: desligar”; acima disso, “Possível curto-circuito” (limites hipotéticos).
+**10.6** Leia a potência ativa (kW) e a aparente (kVA) de uma instalação. Calcule o fator de potência e informe se é preciso corrigi-lo, adotando 0,92 como mínimo. Recuse potência aparente nula.
 
-**10.7** Escolha a seção do condutor pela corrente do circuito, usando esta tabela **simplificada, só para treino**: até 15,5 A, 1,5 mm²; até 21 A, 2,5 mm²; até 28 A, 4 mm²; até 36 A, 6 mm²; acima, “consultar a norma”.
+**10.7** Um termostato de aquecimento liga a resistência abaixo de 18 °C e desliga acima de 22 °C. Entre os dois valores, mantém o estado anterior. Leia a temperatura e o estado atual (0 ou 1) e mostre o novo estado.
 
 ## Questão de interpretação conceitual
 
-**10.8** Dê um exemplo em que vários `if` independentes são a escolha correta, e não o `else if`.
+**10.8** Por que um termostato real usa dois limites, como no exercício anterior, em vez de um só?
 
 ---
 [Voltar ao início](../README.md) · [Prática 10](../praticas/pratica10/README.md)

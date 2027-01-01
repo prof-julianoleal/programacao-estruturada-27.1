@@ -1,6 +1,6 @@
-# Prática 5 — Aritmética e conversões
+# Prática 5 — Resistência equivalente
 
-**Capítulo 5 da apostila** · Usar divisão inteira, resto, conversão de tipo e fórmulas.
+**Capítulo 5 da apostila** · Usar divisão inteira, conversão de tipo, precedência e fórmulas.
 
 ## Roteiro
 
@@ -10,7 +10,7 @@
 
 ## Programa
 
-Um conversor de 10 bits lê 0 a 1023 para 0 a 5 V. Leia o valor inteiro e mostre a tensão, em V, com três casas decimais. Na linha seguinte, mostre a porcentagem da escala, inteira e sem arredondar, no formato `50%`.
+Leia dois resistores, em ohms. Mostre a resistência equivalente em série e em paralelo, com duas casas decimais, nos formatos `Serie: 200.00 ohm` e `Paralelo: 50.00 ohm`.
 
 Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** e cole no [OnlineGDB](https://www.onlinegdb.com/), com a linguagem **C** selecionada.
 
@@ -18,41 +18,41 @@ Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** 
 
 ## Testes
 
-Entrada: `512`
+Entrada: `100 100`
 
 Saída esperada:
 
 ```text
-2.502 V
-50%
+Serie: 200.00 ohm
+Paralelo: 50.00 ohm
 ```
 
-Entrada: `0`
+Entrada: `220 470`
 
 Saída esperada:
 
 ```text
-0.000 V
-0%
+Serie: 690.00 ohm
+Paralelo: 149.86 ohm
 ```
 
-Entrada: `1023`
+Entrada: `1000 10`
 
 Saída esperada:
 
 ```text
-5.000 V
-100%
+Serie: 1010.00 ohm
+Paralelo: 9.90 ohm
 ```
 
 ## Desafio
 
-O sensor fornece 10 mV por °C. Mostre a temperatura.
+Leia também a tensão da fonte e mostre a corrente total em cada ligação.
 
 ## Para responder
 
-1. O que aparece se você calcular `leitura / 1023 * 5`, só com inteiros?
-2. Qual é a menor variação de tensão que esse conversor percebe?
+1. O valor em paralelo é sempre menor que o menor dos dois resistores? Teste.
+2. O que muda se você esquecer os parênteses em `r1 * r2 / (r1 + r2)`?
 
 ---
 [Voltar ao início](../../README.md)

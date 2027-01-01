@@ -3,11 +3,11 @@
 
 int main(void)
 {
-    float t;
+    float v, nominal;
 
-    scanf("%f", &t);
+    scanf("%f %f", &v, &nominal);
 
-    // classifique com else if
+    // decida e mostre
 
     return 0;
 }

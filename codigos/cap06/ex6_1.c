@@ -2,16 +2,13 @@
 
 int main(void)
 {
-    float v;
-    int dentro, fora;
+    int x = 5, y;
 
-    printf("Tensao (V): ");
-    scanf("%f", &v);
-
-    dentro = v >= 198 && v <= 242;
-    fora = !dentro;             // o mesmo que v < 198 || v > 242
-
-    printf("Dentro da faixa: %d\n", dentro);
-    printf("Fora da faixa:   %d\n", fora);
+    y = x++;
+    printf("x = %d, y = %d\n", x, y);
+    y = ++x;
+    printf("x = %d, y = %d\n", x, y);
+    x *= 2 + 1;
+    printf("x = %d\n", x);
     return 0;
 }

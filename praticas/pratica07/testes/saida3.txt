@@ -1,3 +1,3 @@
-Liga: 0xFF
-Desliga: 0xFE
-Inverte: 0xFE
+Normal: 0
+Alarme: 0
+Falha: 1

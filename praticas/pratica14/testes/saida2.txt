@@ -1,3 +1,2 @@
-Invalido
-Invalido
-P = 8.00 kW
+Invalida
+2 medicoes, media 60.0 W

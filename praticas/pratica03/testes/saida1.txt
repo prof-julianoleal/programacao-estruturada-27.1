@@ -1,2 +1,1 @@
-Serie: 200.00 ohm
-Paralelo: 50.00 ohm
+Potencia: 1100.0 W

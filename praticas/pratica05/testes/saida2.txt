@@ -1,2 +1,2 @@
-0.000 V
-0%
+Serie: 690.00 ohm
+Paralelo: 149.86 ohm

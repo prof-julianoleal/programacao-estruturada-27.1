@@ -1,16 +1,15 @@
-# Prática 18 — Arrays com apontadores
+# Prática 18 — Maior e menor medição
 
-**Capítulo 18 da apostila** · Percorrer um array sem usar colchetes.
+**Capítulo 18 da apostila** · Guardar, percorrer e analisar um conjunto de valores.
 
 ## Roteiro
 
-1. Execute o Exemplo 18.1 e confira que as três linhas são iguais.
-2. No depurador, observe quanto o endereço em `p` aumenta a cada `p++`.
-3. Troque o tipo do array para `double` e observe de novo.
+1. Execute o Exemplo 18.2 no depurador e observe o array sendo preenchido.
+2. Troque a condição por `k <= N` e veja o que acontece. O compilador avisou? Desfaça.
 
 ## Programa
 
-Leia cinco correntes inteiras e um limite. Usando apontadores, sem `[ ]` fora da declaração, substitua pelo limite todo valor que o ultrapassar. Mostre o array corrigido em uma linha, separado por espaços, e, na linha seguinte, quantos valores foram alterados.
+Leia seis temperaturas inteiras e guarde em um array. Mostre a maior e a menor, com a posição em que ocorreram (de 1 a 6), nos formatos `Maior: 31 (leitura 4)` e `Menor: 25 (leitura 1)`. Se houver empate, vale a primeira.
 
 Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** e cole no [OnlineGDB](https://www.onlinegdb.com/), com a linguagem **C** selecionada.
 
@@ -18,32 +17,41 @@ Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** 
 
 ## Testes
 
-Entrada: `10 55 20 70 30 50`
+Entrada: `25 28 30 31 29 27`
 
 Saída esperada:
 
 ```text
-10 50 20 50 30
-2
+Maior: 31 (leitura 4)
+Menor: 25 (leitura 1)
 ```
 
-Entrada: `1 2 3 4 5 9`
+Entrada: `5 5 5 5 5 5`
 
 Saída esperada:
 
 ```text
-1 2 3 4 5
-0
+Maior: 5 (leitura 1)
+Menor: 5 (leitura 1)
+```
+
+Entrada: `-3 -1 -7 -2 -9 -4`
+
+Saída esperada:
+
+```text
+Maior: -1 (leitura 2)
+Menor: -9 (leitura 5)
 ```
 
 ## Desafio
 
-Escreva o array de trás para a frente usando `p--`.
+Mostre as leituras na ordem inversa. Depois, ordene o array do menor para o maior, trocando de lugar os vizinhos fora de ordem.
 
 ## Para responder
 
-1. De quanto em quanto o endereço aumentou para `int` e para `double`? Por quê?
-2. O que significa `v + 5` em um array de 5 elementos?
+1. Por que não dá para mostrar na ordem inversa sem um array?
+2. Qual é o maior índice válido?
 
 ---
 [Voltar ao início](../../README.md)

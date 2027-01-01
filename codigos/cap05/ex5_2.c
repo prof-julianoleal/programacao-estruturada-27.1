@@ -1,14 +1,18 @@
 #include <stdio.h>
+#include <math.h>
 
 int main(void)
 {
-    int x = 5, y;
+    double r, x, z;
 
-    y = x++;
-    printf("x = %d, y = %d\n", x, y);
-    y = ++x;
-    printf("x = %d, y = %d\n", x, y);
-    x *= 2 + 1;
-    printf("x = %d\n", x);
+    printf("R (ohm): ");
+    scanf("%lf", &r);
+    printf("X (ohm): ");
+    scanf("%lf", &x);
+
+    z = sqrt(r * r + x * x);
+
+    printf("Z = %.2f ohm\n", z);
+    printf("Fator de potencia = %.2f\n", r / z);
     return 0;
 }

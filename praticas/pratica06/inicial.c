@@ -3,11 +3,11 @@
 
 int main(void)
 {
-    int b1, b2, grade, emergencia;
+    int x;
 
-    scanf("%d %d %d %d", &b1, &b2, &grade, &emergencia);
+    scanf("%d", &x);
 
-    // monte a expressao e mostre
+    // quatro atribuicoes, com um printf depois de cada uma
 
     return 0;
 }

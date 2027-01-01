@@ -1,17 +1,26 @@
 #include <stdio.h>
-#define N 4
 
 int main(void)
 {
-    int v[N] = {10, 20, 30, 40};
+    int n, normais = 0, fora = 0;
+    float v;
 
-    for (int i = 0; i < N; i++) printf("%d ", v[i]);
-    printf("\n");
+    do {
+        printf("Quantas leituras (1 a 10)? ");
+        scanf("%d", &n);
+    } while (n < 1 || n > 10);
 
-    for (int i = 0; i < N; i++) printf("%d ", *(v + i));
-    printf("\n");
+    for (int k = 1; k <= n; k++) {
+        printf("Tensao %d (V): ", k);
+        scanf("%f", &v);
+        if (v >= 198 && v <= 242) {
+            normais++;
+        } else {
+            fora++;
+            printf("  Fora da faixa\n");
+        }
+    }
 
-    for (int *p = v; p < v + N; p++) printf("%d ", *p);
-    printf("\n");
+    printf("Normais: %d  Fora: %d\n", normais, fora);
     return 0;
 }

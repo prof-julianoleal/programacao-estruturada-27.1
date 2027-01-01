@@ -2,13 +2,23 @@
 
 int main(void)
 {
-    float d;
+    float i, soma = 0;
+    int n = 0;
 
-    do {
-        printf("Ciclo de trabalho (0 a 100 %%): ");
-        scanf("%f", &d);
-    } while (d < 0 || d > 100);
+    printf("Corrente (negativo encerra): ");
+    scanf("%f", &i);
 
-    printf("Tensao media: %.1f V\n", 24 * d / 100);
+    while (i >= 0) {
+        soma += i;      // acumulador
+        n++;            // contador
+        printf("Corrente (negativo encerra): ");
+        scanf("%f", &i);
+    }
+
+    if (n > 0) {
+        printf("%d leituras, media %.2f A\n", n, soma / n);
+    } else {
+        printf("Nenhuma leitura\n");
+    }
     return 0;
 }

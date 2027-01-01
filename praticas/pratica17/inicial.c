@@ -3,12 +3,14 @@
 
 int main(void)
 {
-    int h1, h2, h3, motor, horas;
-    int *alvo = NULL;
+    int opcao, kwh, total = 0;
 
-    scanf("%d %d %d %d %d", &h1, &h2, &h3, &motor, &horas);
-
-    // escolha o alvo, some e mostre
+    do {
+        scanf("%d", &opcao);
+        switch (opcao) {
+            // complete
+        }
+    } while (0);    // troque o 0 pela condicao de repetir
 
     return 0;
 }

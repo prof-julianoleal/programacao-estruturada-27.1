@@ -2,25 +2,31 @@
 
 int main(void)
 {
-    int ajuste_a = 20, ajuste_b = 50;
-    int *alvo = NULL;
-    char canal;
+    int opcao, ligado = 0;
 
-    printf("Canal (A/B): ");
-    scanf(" %c", &canal);
+    do {
+        printf("1-Ligar 2-Desligar 3-Estado 0-Sair: ");
+        scanf("%d", &opcao);
 
-    if (canal == 'A') {
-        alvo = &ajuste_a;
-    } else if (canal == 'B') {
-        alvo = &ajuste_b;
-    }
-
-    if (alvo != NULL) {
-        *alvo += 5;
-    } else {
-        printf("Canal invalido\n");
-    }
-
-    printf("A = %d   B = %d\n", ajuste_a, ajuste_b);
+        switch (opcao) {
+            case 1:
+                ligado = 1;
+                printf("Motor ligado\n");
+                break;
+            case 2:
+                ligado = 0;
+                printf("Motor desligado\n");
+                break;
+            case 3:
+                if (ligado) printf("Estado: LIGADO\n");
+                else        printf("Estado: DESLIGADO\n");
+                break;
+            case 0:
+                printf("Encerrando\n");
+                break;
+            default:
+                printf("Opcao invalida\n");
+        }
+    } while (opcao != 0);
     return 0;
 }

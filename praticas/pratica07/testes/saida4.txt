@@ -1,0 +1,3 @@
+Normal: 0
+Alarme: 0
+Falha: 1

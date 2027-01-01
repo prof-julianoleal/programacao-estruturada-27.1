@@ -1,5 +1,4 @@
-180 V: 4.09 A
-190 V: 4.32 A
-200 V: 4.55 A
-210 V: 4.77 A
-220 V: 5.00 A
+Peca 1: 45 g
+Peca 2: 50 g
+Peca 3: 48 g
+Total: 3 pecas

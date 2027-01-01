@@ -1,2 +1,1 @@
-Serie: 1010.00 ohm
-Paralelo: 9.90 ohm
+Potencia: 24.0 W

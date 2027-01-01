@@ -1,35 +1,26 @@
-# Capítulo 17 — Apontadores
+# Capítulo 17 — Repetição com Teste no Final: do-while
 
 Exercícios propostos. O gabarito está no Apêndice E da [apostila](../apostila/Apostila_Programacao_Estruturada.pdf). Tente resolver antes de consultar!
 
 ## Exercícios de fixação
 
-**17.1** Com `int x = 7, *p = &x;`, diga o que representa: (a) `x`; (b) `&x`; (c) `p`; (d) `*p`; (e) `&p`.
+**17.1** O que mostra cada trecho? (a) `int i = 9; while (i < 5) { printf("%d", i); i++; }` (b) `int i = 9; do { printf("%d", i); i++; } while (i < 5);`
 
-**17.2** O que será mostrado?
+**17.2** Escreva a condição de repetição para aceitar somente: (a) valores positivos; (b) as letras S ou N; (c) números pares entre 2 e 12.
 
-```c
-int a = 3, b = 8;
-int *p = &a;
-*p = 10;
-p = &b;
-*p = *p + a;
-printf("%d %d\n", a, b);
-```
+**17.3** Leia uma senha numérica até o usuário digitar 2468 e mostre quantas tentativas foram feitas.
 
-**17.3** Encontre o erro: (a) `int n; int *p = n;` (b) `float x; int *p = &x;` (c) `int *p; scanf("%d", p);`
+**17.4** Altere o exercício anterior para bloquear o acesso depois de três tentativas erradas.
 
-**17.4** Leia dois números e use um apontador para apontar para o maior deles. Depois, usando só o apontador, dobre esse valor e mostre os dois.
+## Exercícios contextualizados
 
-## Exercício contextualizado
+**17.5** Faça um programa de conversões com menu: 1, cv para kW ($1$ cv $=0{,}736$ kW); 2, °C para °F; 3, rpm para rad/s; 0, sair.
 
-**17.5** Três motores têm horímetros em variáveis separadas. Leia o número do motor (1 a 3) e as horas trabalhadas. Use um apontador para somar as horas ao horímetro certo e mostre os três.
+**17.6** Escreva um trecho que leia um número inteiro e, se o usuário digitar uma letra, mostre “Digite um numero”, descarte a linha e peça de novo. Dica: `while (getchar() != '\n');` descarta o que restou da linha.
 
-## Questões de interpretação conceitual
+## Questão de interpretação conceitual
 
-**17.6** Agora você já pode responder: por que o `scanf` precisa do `&`?
-
-**17.7** Qual é a diferença entre `p = q;` e `*p = *q;`, sendo `p` e `q` apontadores?
+**17.7** Dê um exemplo do cotidiano que funcione como `while` e outro que funcione como `do-while`.
 
 ---
 [Voltar ao início](../README.md) · [Prática 17](../praticas/pratica17/README.md)

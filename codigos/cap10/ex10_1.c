@@ -2,19 +2,17 @@
 
 int main(void)
 {
-    float v;
+    float v, r;
 
-    printf("Tensao da bateria (V): ");
+    printf("Tensao (V): ");
     scanf("%f", &v);
+    printf("Resistencia (ohm): ");
+    scanf("%f", &r);
 
-    if (v < 11) {
-        printf("Critica: recarregue imediatamente\n");
-    } else if (v < 12) {
-        printf("Baixa\n");
-    } else if (v < 13) {
-        printf("Normal\n");
+    if (r <= 0) {
+        printf("Erro: a resistencia deve ser maior que zero.\n");
     } else {
-        printf("Cheia\n");
+        printf("Corrente = %.3f A\n", v / r);
     }
     return 0;
 }

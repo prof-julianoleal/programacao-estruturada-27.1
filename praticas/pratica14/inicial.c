@@ -3,14 +3,14 @@
 
 int main(void)
 {
-    float fp;
+    int p, n = 0, soma = 0;
 
-    do {
-        scanf("%f", &fp);
-        // avise se for invalido
-    } while (0);    // troque o 0 pela condicao de repetir
+    scanf("%d", &p);
+    while (p != 0) {
+        // valide, acumule, conte e leia o proximo
+    }
 
-    // calcule e mostre
+    // mostre a quantidade e a media
 
     return 0;
 }

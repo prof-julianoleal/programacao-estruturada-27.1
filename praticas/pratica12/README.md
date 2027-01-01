@@ -1,16 +1,15 @@
-# Prática 12 — Repetição com while
+# Prática 12 — Menu da lei de Ohm
 
-**Capítulo 12 da apostila** · Repetir até que uma condição seja atingida.
+**Capítulo 12 da apostila** · Usar switch para selecionar operações.
 
 ## Roteiro
 
-1. Execute o Exemplo 12.1 com três leituras e depois encerrando logo na primeira.
-2. Apague a leitura dentro do laço, execute e use **Stop** para interromper. Explique o que houve.
-3. No depurador, acompanhe `soma` e `n` a cada volta.
+1. Execute o Exemplo 12.1 com as opções `V`, `i` e `x`.
+2. Retire um dos `break` e execute de novo. Explique o resultado.
 
 ## Programa
 
-Leia potências de aparelhos, em W, até ser digitado 0. Mostre a quantidade de aparelhos e a potência total, no formato `3 aparelhos, 1660 W`.
+Leia um código e dois valores. Código 1: leia R e I e mostre a tensão, no formato `V = 220.00 V`. Código 2: leia V e R e mostre a corrente, `I = 5.00 A`. Código 3: leia V e I e mostre a resistência, `R = 440.00 ohm`. Para outro código, mostre `Opcao invalida`.
 
 Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** e cole no [OnlineGDB](https://www.onlinegdb.com/), com a linguagem **C** selecionada.
 
@@ -18,38 +17,46 @@ Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** 
 
 ## Testes
 
-Entrada: `100 60 1500 0`
+Entrada: `1 44 5`
 
 Saída esperada:
 
 ```text
-3 aparelhos, 1660 W
+V = 220.00 V
 ```
 
-Entrada: `0`
+Entrada: `2 220 44`
 
 Saída esperada:
 
 ```text
-0 aparelhos, 0 W
+I = 5.00 A
 ```
 
-Entrada: `5500 0`
+Entrada: `3 220 0.5`
 
 Saída esperada:
 
 ```text
-1 aparelhos, 5500 W
+R = 440.00 ohm
+```
+
+Entrada: `9 1 1`
+
+Saída esperada:
+
+```text
+Opcao invalida
 ```
 
 ## Desafio
 
-Mostre também a corrente total em 220 V e avise se passar de 20 A.
+Se o divisor for zero, mostre `Divisor nulo` no lugar do resultado.
 
 ## Para responder
 
-1. Por que há um `scanf` antes do laço e outro dentro dele?
-2. O que mostra o seu programa se o primeiro valor for 0? Está certo?
+1. O que acontece se o `default` for retirado e o usuário digitar 9?
+2. Dá para usar `switch` com uma variável `float`? Teste.
 
 ---
 [Voltar ao início](../../README.md)

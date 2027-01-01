@@ -3,9 +3,9 @@
 
 int main(void)
 {
-    int leitura;
+    float r1, r2;
 
-    scanf("%d", &leitura);
+    scanf("%f %f", &r1, &r2);
 
     // calcule e mostre
 

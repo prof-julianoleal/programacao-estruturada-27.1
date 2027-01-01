@@ -1,2 +1,2 @@
-10 50 20 50 30 
-2
+Maior: 31 (leitura 4)
+Menor: 25 (leitura 1)

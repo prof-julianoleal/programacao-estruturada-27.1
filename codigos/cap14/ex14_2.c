@@ -2,31 +2,27 @@
 
 int main(void)
 {
-    int opcao, ligado = 0;
+    int n, k = 0;
+    float p, soma = 0;
 
-    do {
-        printf("1-Ligar 2-Desligar 3-Estado 0-Sair: ");
-        scanf("%d", &opcao);
+    printf("Quantas medicoes? ");
+    scanf("%d", &n);
+    while (n <= 0) {
+        printf("Digite um valor positivo: ");
+        scanf("%d", &n);
+    }
 
-        switch (opcao) {
-            case 1:
-                ligado = 1;
-                printf("Motor ligado\n");
-                break;
-            case 2:
-                ligado = 0;
-                printf("Motor desligado\n");
-                break;
-            case 3:
-                if (ligado) printf("Estado: LIGADO\n");
-                else        printf("Estado: DESLIGADO\n");
-                break;
-            case 0:
-                printf("Encerrando\n");
-                break;
-            default:
-                printf("Opcao invalida\n");
+    while (k < n) {
+        printf("Potencia %d (W): ", k + 1);
+        scanf("%f", &p);
+        if (p >= 0) {
+            soma += p;
+            k++;            // so conta a leitura valida
+        } else {
+            printf("Invalida, repita\n");
         }
-    } while (opcao != 0);
+    }
+
+    printf("Media: %.1f W\n", soma / n);
     return 0;
 }

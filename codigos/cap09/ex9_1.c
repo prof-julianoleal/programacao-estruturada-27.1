@@ -2,17 +2,13 @@
 
 int main(void)
 {
-    float v, r;
-
-    printf("Tensao (V): ");
-    scanf("%f", &v);
-    printf("Resistencia (ohm): ");
-    scanf("%f", &r);
-
-    if (r <= 0) {
-        printf("Erro: a resistencia deve ser maior que zero.\n");
-    } else {
-        printf("Corrente = %.3f A\n", v / r);
+    int x = 1, total = 0;
+    {
+        int x = 50;             // outra variavel, so deste bloco
+        total = total + x;
+        printf("Dentro do bloco: x = %d\n", x);
     }
+    printf("Fora do bloco:   x = %d\n", x);
+    printf("Total:           %d\n", total);
     return 0;
 }

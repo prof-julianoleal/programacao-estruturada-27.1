@@ -1,0 +1,2 @@
+Maior: -1 (leitura 2)
+Menor: -9 (leitura 5)

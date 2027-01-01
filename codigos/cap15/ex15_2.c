@@ -1,29 +1,22 @@
 #include <stdio.h>
-#define LIMITE 50.0
+#define N 5
 
 int main(void)
 {
-    float i, soma = 0;
-    int validas = 0;
+    float t, maior, menor, soma;
 
-    for (int k = 1; k <= 10; k++) {
-        printf("Leitura %d (A): ", k);
-        scanf("%f", &i);
+    printf("Leitura 1: ");
+    scanf("%f", &t);
+    maior = menor = soma = t;
 
-        if (i < 0) {
-            printf("  sensor com falha, ignorada\n");
-            continue;
-        }
-        if (i > LIMITE) {
-            printf("  SOBRECORRENTE: desligando\n");
-            break;
-        }
-        soma += i;
-        validas++;
+    for (int i = 2; i <= N; i++) {
+        printf("Leitura %d: ", i);
+        scanf("%f", &t);
+        soma += t;
+        if (t > maior) maior = t;
+        if (t < menor) menor = t;
     }
 
-    if (validas > 0) {
-        printf("Media de %d leituras: %.1f A\n", validas, soma / validas);
-    }
+    printf("Maior: %.1f  Menor: %.1f  Media: %.2f\n", maior, menor, soma / N);
     return 0;
 }

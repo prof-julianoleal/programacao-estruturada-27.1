@@ -1,2 +1,3 @@
-3.0 C
-37.4 F
+Liga: 0xFF
+Desliga: 0xFE
+Bit: 1

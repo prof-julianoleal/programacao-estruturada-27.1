@@ -3,12 +3,12 @@
 
 int main(void)
 {
-    unsigned int x;
-    int n;
+    float i;
+    int normal, alarme, falha;
 
-    scanf("%x %d", &x, &n);
+    scanf("%f", &i);
 
-    // aplique as mascaras e mostre com %02X
+    // monte as tres expressoes e mostre
 
     return 0;
 }

@@ -1,35 +1,45 @@
-# Capítulo 9 — Decisão Simples e Composta: if e else
+# Capítulo 9 — Comandos, Blocos e Depuração
 
 Exercícios propostos. O gabarito está no Apêndice E da [apostila](../apostila/Apostila_Programacao_Estruturada.pdf). Tente resolver antes de consultar!
 
 ## Exercícios de fixação
 
-**9.1** O que será mostrado para `t = 80`? E para `t = 60`?
+**9.1** Classifique em expressão, comando ou bloco: (a) `v * i`; (b) `p = v * i;`; (c) `{ a = 1; b = 2; }`; (d) `;`.
+
+**9.2** O que será mostrado?
 
 ```c
-if (t > 70)
-    printf("Alarme ");
-    printf("Ventilador ligado ");
-printf("Fim");
+int n = 10;
+{ int n = 3; n++; }
+n++;
+printf("%d\n", n);
 ```
 
-**9.2** Leia um número inteiro e diga se é par ou ímpar.
+**9.3** Por que este trecho não compila?
 
-**9.3** Leia dois valores e mostre o maior. O que o seu programa faz se forem iguais?
+```c
+{ int r = 47; }
+printf("%d\n", r);
+```
 
-**9.4** Leia a nota final e mostre “Aprovado” se for maior ou igual a 6,0, ou “Exame final”, caso contrário.
+**9.4** Reescreva com boa indentação, bons nomes e uma constante:
 
-**9.5** Desenhe o fluxograma do exercício 9.3.
+```c
+int main(void){float a,b;scanf("%f",&a);b=a*0.95;printf("%.2f",b);return 0;}
+```
 
-## Exercícios contextualizados
+## Exercício contextualizado
 
-**9.6** Leia a potência ativa (kW) e a aparente (kVA) de uma instalação. Calcule o fator de potência e informe se é preciso corrigi-lo, adotando 0,92 como mínimo. Recuse potência aparente nula.
+**9.5** O programa abaixo deveria converter a rotação de rpm para rad/s ($\omega=2\pi n/60$). Para 1800 rpm, o esperado é 188,5. Aplique os quatro passos da depuração, diga qual é o erro e corrija.
 
-**9.7** Um termostato de aquecimento liga a resistência abaixo de 18 °C e desliga acima de 22 °C. Entre os dois valores, mantém o estado anterior. Leia a temperatura e o estado atual (0 ou 1) e mostre o novo estado.
+```c
+int n = 1800;
+float w = 2 * 3.1416 * (n / 3600) * 60;
+```
 
 ## Questão de interpretação conceitual
 
-**9.8** Por que um termostato real usa dois limites, como no exercício anterior, em vez de um só?
+**9.6** Um colega corrigiu cinco linhas de uma vez e o programa funcionou. O que ele deixou de aprender e que risco corre?
 
 ---
 [Voltar ao início](../README.md) · [Prática 9](../praticas/pratica09/README.md)

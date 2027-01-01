@@ -1,45 +1,26 @@
-# Capítulo 8 — Comandos, Blocos e Depuração
+# Capítulo 8 — Operadores Bit a Bit
 
 Exercícios propostos. O gabarito está no Apêndice E da [apostila](../apostila/Apostila_Programacao_Estruturada.pdf). Tente resolver antes de consultar!
 
 ## Exercícios de fixação
 
-**8.1** Classifique em expressão, comando ou bloco: (a) `v * i`; (b) `p = v * i;`; (c) `{ a = 1; b = 2; }`; (d) `;`.
+**8.1** Converta: (a) 1011 0110 para hexadecimal; (b) `0x3C` para binário; (c) `0x1F` para decimal.
 
-**8.2** O que será mostrado?
+**8.2** Com `a = 0x5A` e `b = 0x0F`, calcule: (a) `a & b`; (b) `a | b`; (c) `a ^ b`; (d) `a >> 4`; (e) `(a << 1) & 0xFF`.
 
-```c
-int n = 10;
-{ int n = 3; n++; }
-n++;
-printf("%d\n", n);
-```
+**8.3** Escreva a instrução que, na variável `porta`: (a) liga o bit 3; (b) desliga o bit 6; (c) inverte os bits 0 e 1; (d) desliga todos, menos o bit 4.
 
-**8.3** Por que este trecho não compila?
-
-```c
-{ int r = 47; }
-printf("%d\n", r);
-```
-
-**8.4** Reescreva com boa indentação, bons nomes e uma constante:
-
-```c
-int main(void){float a,b;scanf("%f",&a);b=a*0.95;printf("%.2f",b);return 0;}
-```
+**8.4** Escreva um programa que leia um número de 0 a 15 e mostre os seus quatro bits, do mais para o menos significativo.
 
 ## Exercício contextualizado
 
-**8.5** O programa abaixo deveria converter a rotação de rpm para rad/s ($\omega=2\pi n/60$). Para 1800 rpm, o esperado é 188,5. Aplique os quatro passos da depuração, diga qual é o erro e corrija.
+**8.5** Uma central de alarme guarda 8 zonas em um byte (1 = zona violada). Leia o byte em hexadecimal e o número de uma zona, de 0 a 7. Mostre se a zona está violada (1 ou 0) e o novo valor do byte depois de rearmar, isto é, zerar, essa zona.
 
-```c
-int n = 1800;
-float w = 2 * 3.1416 * (n / 3600) * 60;
-```
+## Questões de interpretação conceitual
 
-## Questão de interpretação conceitual
+**8.6** Por que `porta = 0x08;` não é uma boa forma de ligar o bit 3?
 
-**8.6** Um colega corrigiu cinco linhas de uma vez e o programa funcionou. O que ele deixou de aprender e que risco corre?
+**8.7** Uma forma de saber se um número é ímpar é `n & 1`. Por que funciona?
 
 ---
 [Voltar ao início](../README.md) · [Prática 8](../praticas/pratica08/README.md)

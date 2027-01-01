@@ -1,41 +1,28 @@
-# Capítulo 15 — Laços Aninhados, break e continue
+# Capítulo 15 — Repetição Contada: for
 
 Exercícios propostos. O gabarito está no Apêndice E da [apostila](../apostila/Apostila_Programacao_Estruturada.pdf). Tente resolver antes de consultar!
 
 ## Exercícios de fixação
 
-**15.1** O que será mostrado?
+**15.1** Escreva os valores mostrados: (a) `for (i = 2; i < 10; i += 3) printf("%d ", i);` (b) `for (i = 5; i >= 0; i--) printf("%d ", i);`
 
-```c
-for (int i = 1; i <= 3; i++) {
-    for (int j = 1; j <= i; j++) printf("*");
-    printf("\n");
-}
-```
+**15.2** Reescreva com `while`: `for (int k = 1; k <= 8; k++) soma += k;`. Quanto vale `soma` no fim, se começar em 0?
 
-**15.2** O que será mostrado?
+**15.3** Leia um número e mostre a sua tabuada, de 1 a 10.
 
-```c
-for (int i = 1; i <= 6; i++) {
-    if (i == 3) continue;
-    if (i == 5) break;
-    printf("%d ", i);
-}
-```
+**15.4** Leia $n$ e mostre $n!=1\cdot2\cdot3\cdots n$. Para que valores de $n$ o `int` deixa de ser suficiente?
 
-**15.3** Mostre a tabuada completa, de 1 a 9, em forma de tabela 9 por 9.
-
-**15.4** Leia um número inteiro maior que 1 e diga se é primo. Pare de testar ao encontrar o primeiro divisor.
+**15.5** Mostre os números de 1 a 100 que são múltiplos de 7.
 
 ## Exercícios contextualizados
 
-**15.5** Mostre todas as combinações de dois resistores da lista 100, 220 e 470 Ω em paralelo, sem repetir pares invertidos. Dica: use valores de `i` e `j` de 0 a 2 e um `switch`, ou espere os arrays do próximo capítulo.
+**15.6** Leia o consumo dos 12 meses do ano e mostre o total, a média e o mês de maior consumo.
 
-**15.6** Para 3 quadros elétricos com 4 circuitos cada, leia as correntes e mostre o total de cada quadro e o total geral.
+**15.7** Leia a quantidade de resistores e o valor de cada um. Mostre a resistência equivalente em série e em paralelo.
 
 ## Questão de interpretação conceitual
 
-**15.7** No exercício anterior, onde o acumulador de cada quadro deve ser zerado? O que aconteceria se fosse zerado antes dos dois laços?
+**15.8** Na escolha entre `for` e `while`, que pergunta você deve fazer sobre o problema?
 
 ---
 [Voltar ao início](../README.md) · [Prática 15](../praticas/pratica15/README.md)

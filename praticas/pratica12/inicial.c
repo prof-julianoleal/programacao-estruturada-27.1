@@ -3,14 +3,14 @@
 
 int main(void)
 {
-    int p, n = 0, total = 0;
+    int codigo;
+    float a, b;
 
-    scanf("%d", &p);
-    while (p != 0) {
-        // acumule, conte e leia o proximo
+    scanf("%d %f %f", &codigo, &a, &b);
+
+    switch (codigo) {
+        // complete
     }
-
-    // mostre
 
     return 0;
 }

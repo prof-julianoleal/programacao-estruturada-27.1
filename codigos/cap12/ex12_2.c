@@ -3,14 +3,20 @@
 
 int main(void)
 {
-    const double V = 10.0, RC = 10e3 * 1000e-6;   // RC = 10 s
-    double t = 0, v = 0;
+    int a, b, c;
 
-    printf("t (s)   v (V)\n");
-    while (v < 0.95 * V) {
-        v = V * (1 - exp(-t / RC));
-        printf("%5.0f %7.2f\n", t, v);
-        t += 5;
+    printf("Codigos das 3 faixas: ");
+    scanf("%d %d %d", &a, &b, &c);
+
+    printf("Terceira faixa: ");
+    switch (c) {
+        case 0: printf("preto\n");    break;
+        case 1: printf("marrom\n");   break;
+        case 2: printf("vermelho\n"); break;
+        case 3: printf("laranja\n");  break;
+        case 4: printf("amarelo\n");  break;
+        default: printf("(complete o programa)\n");
     }
+    printf("R = %.0f ohm\n", (10 * a + b) * pow(10, c));
     return 0;
 }

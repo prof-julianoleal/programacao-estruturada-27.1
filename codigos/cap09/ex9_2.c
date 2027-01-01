@@ -2,22 +2,10 @@
 
 int main(void)
 {
-    int agua;
-    float v;
+    int a = 7, b = 8;
+    int soma = a + b;
+    float media = soma / 2.0;   // 2.0 torna a divisao decimal
 
-    printf("Ha agua? (1/0): ");
-    scanf("%d", &agua);
-    printf("Tensao (V): ");
-    scanf("%f", &v);
-
-    if (agua) {
-        if (v >= 198 && v <= 242) {
-            printf("Bomba LIGADA\n");
-        } else {
-            printf("Bloqueada: tensao fora da faixa\n");
-        }
-    } else {
-        printf("Bloqueada: falta de agua\n");
-    }
+    printf("Media: %.1f\n", media);
     return 0;
 }

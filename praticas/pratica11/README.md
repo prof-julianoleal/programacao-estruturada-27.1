@@ -1,15 +1,15 @@
-# Prática 11 — Menu com switch
+# Prática 11 — Nível de um reservatório
 
-**Capítulo 11 da apostila** · Usar switch para selecionar operações.
+**Capítulo 11 da apostila** · Encadear decisões e testar todas as fronteiras.
 
 ## Roteiro
 
-1. Execute o Exemplo 11.1 com as opções `V`, `i` e `x`.
-2. Retire um dos `break` e execute de novo. Explique o resultado.
+1. Execute o Exemplo 11.1 com as seis tensões sugeridas no comentário.
+2. Inverta a ordem das duas primeiras condições e repita os testes. O que deu errado?
 
 ## Programa
 
-Leia um código e um valor. Código 1: converta cv em W (multiplique por 736). Código 2: converta kWh em J (multiplique por 3600000). Código 3: converta rpm em Hz (divida por 60). Mostre o resultado com duas casas decimais. Para outro código, mostre `Opcao invalida`.
+Leia o nível de um reservatório, em porcentagem, e mostre: abaixo de 20, `Critico`; de 20 a menos de 50, `Baixo`; de 50 a menos de 90, `Normal`; 90 ou mais, `Cheio`.
 
 Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** e cole no [OnlineGDB](https://www.onlinegdb.com/), com a linguagem **C** selecionada.
 
@@ -17,46 +17,46 @@ Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** 
 
 ## Testes
 
-Entrada: `1 5`
+Entrada: `19.9`
 
 Saída esperada:
 
 ```text
-3680.00
+Critico
 ```
 
-Entrada: `2 1.5`
+Entrada: `20`
 
 Saída esperada:
 
 ```text
-5400000.00
+Baixo
 ```
 
-Entrada: `3 1800`
+Entrada: `50`
 
 Saída esperada:
 
 ```text
-30.00
+Normal
 ```
 
-Entrada: `9 1`
+Entrada: `90`
 
 Saída esperada:
 
 ```text
-Opcao invalida
+Cheio
 ```
 
 ## Desafio
 
-Acrescente o código 4, que converte bar em psi (multiplique por 14,5038).
+Recuse valores fora de 0 a 100. No nível baixo ou crítico, leia também se há água na cisterna (0 ou 1) e diga se a bomba pode ligar.
 
 ## Para responder
 
-1. O que acontece se o `default` for retirado e o usuário digitar 9?
-2. Dá para usar `switch` com a variável `float`? Teste.
+1. Quais são os valores mínimos de teste para cobrir todas as fronteiras?
+2. Por que não é preciso escrever `n >= 20 && n < 50`?
 
 ---
 [Voltar ao início](../../README.md)

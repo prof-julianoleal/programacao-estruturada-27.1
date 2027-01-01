@@ -2,14 +2,13 @@
 
 int main(void)
 {
-    unsigned int estado;
+    int geral, emergencia, local, remoto, permissao;
 
-    printf("Estado (hexadecimal): ");
-    scanf("%x", &estado);
+    printf("Geral, emergencia, local, remoto (0/1): ");
+    scanf("%d %d %d %d", &geral, &emergencia, &local, &remoto);
 
-    printf("Energizado: %u\n", estado & 1);
-    printf("Girando:    %u\n", (estado >> 1) & 1);
-    printf("Falha:      %u\n", (estado >> 3) & 1);
-    printf("Codigo:     %u\n", (estado >> 4) & 7);
+    permissao = geral && !emergencia && (local || remoto);
+
+    printf("Permissao de partida: %d\n", permissao);
     return 0;
 }

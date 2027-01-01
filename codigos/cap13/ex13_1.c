@@ -2,19 +2,17 @@
 
 int main(void)
 {
-    float r;
+    float t;
 
-    printf("R (ohm): ");
-    scanf("%f", &r);
+    printf("Temperatura (0 encerra): ");
+    scanf("%f", &t);
 
-    if (r > 0) {
-        printf(" V (V)   I (mA)   P (mW)\n");
-        for (int v = 0; v <= 12; v += 3) {
-            float i = v / r;
-            printf("%5d %9.2f %8.1f\n", v, i * 1000, v * i * 1000);
-        }
-    } else {
-        printf("Valor invalido\n");
+    while (t != 0) {
+        printf("%.1f C = %.1f F\n", t, 1.8 * t + 32);
+        printf("Temperatura (0 encerra): ");
+        scanf("%f", &t);
     }
+
+    printf("Fim das leituras\n");
     return 0;
 }

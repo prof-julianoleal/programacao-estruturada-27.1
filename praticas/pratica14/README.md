@@ -1,16 +1,16 @@
-# Prática 14 — Validação com do-while
+# Prática 14 — Média de medições
 
-**Capítulo 14 da apostila** · Garantir que o programa só prossiga com valores válidos.
+**Capítulo 14 da apostila** · Usar contador, acumulador e validação de entrada.
 
 ## Roteiro
 
-1. Execute o Exemplo 14.1 com 150, −5 e 75.
-2. Troque `||` por `&&` na condição. Que valores passam a ser aceitos?
-3. Digite uma letra no lugar do número e use **Stop**, se for preciso.
+1. Execute o Exemplo 14.1 no depurador e acompanhe `soma` e `n` a cada volta.
+2. Mude a declaração para `soma` sem o `= 0`, leia os avisos e execute. Desfaça.
+3. Execute o Exemplo 14.2 com quantidade 0 e com uma potência negativa.
 
 ## Programa
 
-Leia um fator de potência até que ele esteja entre 0 (exclusive) e 1 (inclusive). A cada valor recusado, mostre `Invalido`. Depois, mostre a potência ativa de uma carga de 10 kVA, com duas casas decimais, no formato `P = 9.20 kW`.
+Leia potências, inteiras, em W, até ser digitado 0. Um valor negativo não conta: mostre `Invalida` e continue. No fim, mostre a quantidade e a média com uma casa decimal, no formato `3 medicoes, media 553.3 W`. Se não houver medição válida, mostre `Nenhuma medicao`.
 
 Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** e cole no [OnlineGDB](https://www.onlinegdb.com/), com a linguagem **C** selecionada.
 
@@ -18,41 +18,39 @@ Comece pelo arquivo [`inicial.c`](inicial.c): abra, clique em **Copy raw file** 
 
 ## Testes
 
-Entrada: `0.92`
+Entrada: `100 60 1500 0`
 
 Saída esperada:
 
 ```text
-P = 9.20 kW
+3 medicoes, media 553.3 W
 ```
 
-Entrada: `1.5 0 0.8`
+Entrada: `50 -5 70 0`
 
 Saída esperada:
 
 ```text
-Invalido
-Invalido
-P = 8.00 kW
+Invalida
+2 medicoes, media 60.0 W
 ```
 
-Entrada: `-1 1`
+Entrada: `0`
 
 Saída esperada:
 
 ```text
-Invalido
-P = 10.00 kW
+Nenhuma medicao
 ```
 
 ## Desafio
 
-Limite a três tentativas; na terceira falha, use o valor 0,92.
+Mostre também a potência total e avise se a corrente em 220 V passar de 20 A.
 
 ## Para responder
 
-1. Escreva em português a condição de **repetir**.
-2. Por que o `while` comum exigiria repetir o `scanf`?
+1. O que acontece com a média se `soma` e `n` forem inteiros e você esquecer o *cast*?
+2. Onde o programa dividiria por zero sem o teste final?
 
 ---
 [Voltar ao início](../../README.md)

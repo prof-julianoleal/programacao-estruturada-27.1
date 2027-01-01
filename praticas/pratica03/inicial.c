@@ -3,9 +3,9 @@
 
 int main(void)
 {
-    float r1, r2;
+    float v, i;
 
-    scanf("%f %f", &r1, &r2);
+    scanf("%f %f", &v, &i);
 
     // calcule e mostre
 

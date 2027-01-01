@@ -3,17 +3,20 @@
 
 int main(void)
 {
-    float i[N] = {12.0, 48.5, 73.2, 9.1, 30.0};
-    float *maior = i;           // supoe que o primeiro e o maior
+    float i[N], soma = 0, media;
 
-    for (float *p = i + 1; p < i + N; p++) {
-        if (*p > *maior) maior = p;
+    for (int k = 0; k < N; k++) {
+        printf("Corrente %d (A): ", k + 1);
+        scanf("%f", &i[k]);
+        soma += i[k];
     }
-    printf("Maior: %.1f A, posicao %d\n", *maior, (int) (maior - i));
+    media = soma / N;
+    printf("Media: %.2f A\n", media);
 
-    if (*maior > 50) *maior = 50;
-
-    for (int k = 0; k < N; k++) printf("%.1f ", i[k]);
-    printf("\n");
+    for (int k = 0; k < N; k++) {
+        if (i[k] > media) {
+            printf("Acima da media: leitura %d (%.1f A)\n", k + 1, i[k]);
+        }
+    }
     return 0;
 }

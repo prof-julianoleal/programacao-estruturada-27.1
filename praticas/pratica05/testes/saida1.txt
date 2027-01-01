@@ -1,2 +1,2 @@
-2.502 V
-50%
+Serie: 200.00 ohm
+Paralelo: 50.00 ohm

@@ -3,14 +3,14 @@
 
 int main(void)
 {
-    float p, r;
+    int peso, n = 0;
 
-    scanf("%f", &p);
-    r = 220.0 * 220.0 / p;
-
-    for (int v = 180; v <= 220; v += 10) {
-        // calcule e mostre
+    scanf("%d", &peso);
+    while (peso != 0) {
+        // conte, mostre e leia o proximo
     }
+
+    // mostre o total
 
     return 0;
 }

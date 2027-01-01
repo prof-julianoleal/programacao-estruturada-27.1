@@ -1,2 +1,1 @@
-Invalido
-P = 10.00 kW
+Nenhuma medicao
